@@ -21,8 +21,8 @@ To write a Java program using inheritance to calculate the final gold price for 
 
 
 ## PROGRAM:
-#### Developed by: Kailash V
-#### RegisterNumber:  212224240067
+#### Developed by: Abhinav CS
+#### RegisterNumber:  212224040005
 
 ## SOURCE CODE:
 ```
