@@ -25,8 +25,8 @@ To write a Java program demonstrating Composition and Abstract Factory Pattern b
 
 ## PROGRAM:
 
-#### Developed by: Kailash V
-#### RegisterNumber:  212224240067
+#### Developed by:Abhinav CS
+#### RegisterNumber:  212224040005
 
 
 
