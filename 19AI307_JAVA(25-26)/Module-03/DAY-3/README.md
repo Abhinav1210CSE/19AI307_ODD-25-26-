@@ -36,8 +36,8 @@ To write a Java program using an abstract class GameScore with subclasses Arcade
 
 ## PROGRAM:
 
-#### Developed by: Kailash V
-#### RegisterNumber:  212224240067 
+#### Developed by: Abhinav CS
+#### RegisterNumber:  2212224040005
 
 ## SOURCE CODE:
 ```
