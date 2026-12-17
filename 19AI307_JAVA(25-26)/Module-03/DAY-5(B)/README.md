@@ -14,8 +14,8 @@ To convert string inputs into integers using the wrapper class and perform addit
 
 ## PROGRAM:
 
-#### Developed by: Kailash V
-#### RegisterNumber:  212224240067
+#### Developed by: Abhinav CS
+#### RegisterNumber:  212224040005
 
 ## SOURCE CODE:
 ```
