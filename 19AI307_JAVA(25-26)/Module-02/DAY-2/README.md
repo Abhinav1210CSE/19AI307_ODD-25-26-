@@ -23,8 +23,8 @@ cube = x * square(x).
 6. Display the cube.
 7. End the program.
 
-#### Developed by: Kailash V
-#### RegisterNumber:  212224240067
+#### Developed by: Abhinav CS
+#### RegisterNumber:  212224040005
 
 ## SOURCE CODE:
 ```
