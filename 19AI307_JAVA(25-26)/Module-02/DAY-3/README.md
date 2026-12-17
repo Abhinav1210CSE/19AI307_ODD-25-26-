@@ -24,8 +24,8 @@ To write a Java program that defines a class Person with private instance variab
      - Use getter methods to display the values.</br>
 8. End the program.
 
-#### Developed by: Kailash V
-#### RegisterNumber:  212224240067
+#### Developed by: Abhinav CS
+#### RegisterNumber:  212224040005
 
 ## SOURCE CODE:
 ```
