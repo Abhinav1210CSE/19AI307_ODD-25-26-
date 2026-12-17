@@ -25,8 +25,8 @@ To write a Java program that implements the Factory Design Pattern to create and
 
 ## PROGRAM:
 
-#### Developed by: Kailash V
-#### RegisterNumber:  212224240067
+#### Developed by:Abhinav CS
+#### RegisterNumber:  212224040005
 
 
 ## SOURCE CODE:
