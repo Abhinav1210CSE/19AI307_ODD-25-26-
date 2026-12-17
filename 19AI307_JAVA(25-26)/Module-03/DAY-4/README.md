@@ -28,8 +28,8 @@ To implement weather prediction using interfaces with two bots — SunBot and Ra
 
 ## PROGRAM:
 
-#### Developed by: Kailash V
-#### RegisterNumber:  212224240067
+#### Developed by: Abhinav CS
+#### RegisterNumber:  212224040005
 
 ## SOURCE CODE:
 ```
